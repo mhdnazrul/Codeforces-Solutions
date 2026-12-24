@@ -6,7 +6,7 @@
 </p>
 <p align="center">
     <img src="https://img.shields.io/badge/Language-C++%20%7C%20Python-blue?style=for-the-badge&logo=c%2B%2B" alt="Language">
-    <img src="https://img.shields.io/badge/Total%20Solved-527-00b894?style=for-the-badge&logo=codeforces" alt="Total">
+    <img src="https://img.shields.io/badge/Total%20Solved-536-00b894?style=for-the-badge&logo=codeforces" alt="Total">
 </p>
 <p align="center">
     <b>🚀 Find me on: </b>
@@ -16,15 +16,15 @@
 ---
 
 ## 📊 Statistics
-**Total Problems Solved:** 527
+**Total Problems Solved:** 536
 
 <details><summary><b>Breakdown by Difficulty</b></summary>
 
 | Difficulty | Count |
 | :--- | :--- |
-| 800 | 309 |
+| 800 | 317 |
 | 900 | 101 |
-| 1000 | 47 |
+| 1000 | 48 |
 | 1100 | 30 |
 | 1200 | 15 |
 | 1300 | 13 |
@@ -43,20 +43,20 @@
 | brute force | 81 |
 | combinatorics | 4 |
 | communication | 2 |
-| constructive algorithms | 52 |
+| constructive algorithms | 54 |
 | data structures | 16 |
 | dfs and similar | 6 |
 | dp | 27 |
 | expression parsing | 2 |
-| games | 14 |
+| games | 15 |
 | geometry | 3 |
 | graph matchings | 3 |
 | graphs | 4 |
-| greedy | 158 |
+| greedy | 159 |
 | hashing | 3 |
-| implementation | 278 |
+| implementation | 284 |
 | interactive | 2 |
-| math | 168 |
+| math | 170 |
 | number theory | 29 |
 | probabilities | 1 |
 | schedules | 2 |
@@ -154,6 +154,7 @@
 | 379A | A New Year Candles | 1000 | `implementation` | [View](https://codeforces.com/problemset/problem/379/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_New_Year_Candles.cpp) |
 | 339B | B Xenia and Ringroad | 1000 | `implementation` | [View](https://codeforces.com/contest/339/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Xenia_and_Ringroad.cpp) |
 | 230A | A Dragons | 1000 | `greedy`, `sortings` | [View](https://codeforces.com/contest/230/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Dragons.cpp) |
+| 2271B | MEX Game | 1000 | `games` | [View](https://codeforces.com/contest/2271/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2271B_MEX_Game.cpp) |
 | 2266C | AND OR Sort | 1000 | `greedy`, `strings` | [View](https://codeforces.com/contest/2266/problem/C) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2266C_AND_OR_Sort.cpp) |
 | 2264B | Knifes Pill Farm | 1000 | `data structures`, `greedy`, ... | [View](https://codeforces.com/contest/2264/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2264B_Knifes_Pill_Farm.cpp) |
 | 2254C1 | Marenol easy version | 1000 | `greedy` | [View](https://codeforces.com/contest/2254/problem/C1) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2254C1_Marenol_easy_version.cpp) |
@@ -290,10 +291,10 @@
 | 105940I | I The Youngest in ASZoo | 900 | `implementation` | [View](https://codeforces.com/gym/105940/problem/I) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Gyms/I_The_Youngest_in_ASZoo.cpp) |
 | 105940G | G Cheetahs Hunting Deers Easy | 900 | `implementation` | [View](https://codeforces.com/gym/105940/problem/G) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Gyms/G_Cheetahs_Hunting_Deers_Easy.cpp) |
 | 104289A | String Removal | 900 | `implementation` | [View](https://codeforces.com/gym/104289/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Gyms/104289A_String_Removal.cpp) |
-| N/A | B Worms | 800 | `implementation` | [View](#) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Worms.cpp) |
 | N/A | 100 A B | 800 | `implementation` | [View](#) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/100_A_B.cpp) |
 | N/A | A AppendAppendAppend | 800 | `implementation` | [View](#) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_AppendAppendAppend.cpp) |
 | N/A | A Range Minimum Query | 800 | `implementation` | [View](#) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Range_Minimum_Query.cpp) |
+| N/A | B Worms | 800 | `implementation` | [View](#) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Worms.cpp) |
 | 9A | Die Roll | 800 | `math`, `probabilities` | [View](https://codeforces.com/problemset/problem/9/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/9A_Die_Roll.cpp) |
 | 996A | A Hit the Lottery | 800 | `dp`, `greedy` | [View](https://codeforces.com/problemset/problem/996/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Hit_the_Lottery.cpp) |
 | 977A | A Wrong Subtraction | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/977/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Wrong_Subtraction.cpp) |
@@ -303,8 +304,8 @@
 | 785A | A Anton and Polyhedrons | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/785/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Anton_and_Polyhedrons.cpp) |
 | 758A | A Holiday Of Equality | 800 | `implementation`, `math` | [View](https://codeforces.com/contest/758/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Holiday_Of_Equality.cpp) |
 | 749A | Bachgold Problem | 800 | `greedy`, `implementation`, ... | [View](https://codeforces.com/contest/749/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/749A_Bachgold_Problem.cpp) |
-| 734A | B Anton and Danik | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/734/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Anton_and_Danik.cpp) |
 | 734A | A Anton and Danik | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/734/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Anton_and_Danik.cpp) |
+| 734A | B Anton and Danik | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/734/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Anton_and_Danik.cpp) |
 | 732A | A Buy a Shovel | 800 | `brute force`, `constructive algorithms`, ... | [View](https://codeforces.com/problemset/problem/732/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Buy_a_Shovel.cpp) |
 | 71A | A Way Too Long Words | 800 | `strings` | [View](https://codeforces.com/problemset/problem/71/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Way_Too_Long_Words.cpp) |
 | 707A | Brains Photos | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/707/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/707A_Brains_Photos.cpp) |
@@ -323,8 +324,8 @@
 | 630A | A Again Twenty Five | 800 | `number theory` | [View](https://codeforces.com/problemset/problem/630/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Again_Twenty_Five.cpp) |
 | 620A | A Professor GukiZ s Robot | 800 | `implementation`, `math` | [View](https://codeforces.com/contest/620/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Professor_GukiZ_s_Robot.cpp) |
 | 61A | A Ultra Fast Mathematician | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/61/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Ultra_Fast_Mathematician.cpp) |
-| 617A | A Sum of 2050 | 800 | `math` | [View](https://codeforces.com/problemset/problem/617/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Sum_of_2050.cpp) |
 | 617A | A Elephant | 800 | `math` | [View](https://codeforces.com/problemset/problem/617/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Elephant.cpp) |
+| 617A | A Sum of 2050 | 800 | `math` | [View](https://codeforces.com/problemset/problem/617/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Sum_of_2050.cpp) |
 | 59A | A Word | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/59/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Word.cpp) |
 | 581A | A Vasya the Hipster | 800 | `implementation`, `math` | [View](https://codeforces.com/contest/581/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Vasya_the_Hipster.cpp) |
 | 546A | A Soldier and Bananas | 800 | `brute force`, `implementation`, ... | [View](https://codeforces.com/problemset/problem/546/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Soldier_and_Bananas.cpp) |
@@ -366,9 +367,14 @@
 | 263A | A Beautiful Matrix | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/263/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Beautiful_Matrix.cpp) |
 | 236A | A Boy or Girl | 800 | `brute force`, `implementation`, ... | [View](https://codeforces.com/problemset/problem/236/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Boy_or_Girl.cpp) |
 | 231A | A Team | 800 | `brute force`, `greedy` | [View](https://codeforces.com/problemset/problem/231/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Team.cpp) |
+| 2305C | Who Clapped | 800 | `implementation` | [View](https://codeforces.com/contest/2305/problem/C) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2305C_Who_Clapped.cpp) |
+| 2305B | Stable Wall | 800 | `implementation` | [View](https://codeforces.com/contest/2305/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2305B_Stable_Wall.cpp) |
+| 2305A | QuietHour Alarm | 800 | `implementation` | [View](https://codeforces.com/contest/2305/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2305A_QuietHour_Alarm.cpp) |
+| 2304C | Minimum Difference | 800 | `constructive algorithms`, `math` | [View](https://codeforces.com/contest/2304/problem/C) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2304C_Minimum_Difference.cpp) |
+| 2304B | The Last Piece | 800 | `implementation` | [View](https://codeforces.com/contest/2304/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2304B_The_Last_Piece.cpp) |
+| 2304A | Tired Knights | 800 | `greedy`, `implementation` | [View](https://codeforces.com/contest/2304/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2304A_Tired_Knights.cpp) |
 | 228A | A Is your horseshoe on the other hoof | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/228/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Is_your_horseshoe_on_the_other_hoof.cpp) |
-| 2271B | MEX Game | 800 | `implementation` | [View](https://codeforces.com/contest/2271/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2271B_MEX_Game.cpp) |
-| 2271A | Robot Odd Moves | 800 | `implementation` | [View](https://codeforces.com/contest/2271/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2271A_Robot_Odd_Moves.cpp) |
+| 2271A | Robot Odd Moves | 800 | `constructive algorithms`, `math` | [View](https://codeforces.com/contest/2271/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2271A_Robot_Odd_Moves.cpp) |
 | 2266B | Three Piles | 800 | `games`, `greedy`, ... | [View](https://codeforces.com/contest/2266/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2266B_Three_Piles.cpp) |
 | 2266A | Good Contest | 800 | `greedy` | [View](https://codeforces.com/contest/2266/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2266A_Good_Contest.cpp) |
 | 2264A | Rumb Needs a Hand | 800 | `implementation`, `sortings`, ... | [View](https://codeforces.com/contest/2264/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/2264A_Rumb_Needs_a_Hand.cpp) |
@@ -522,8 +528,8 @@
 | 1873B | B Good Kid | 800 | `brute force`, `greedy`, ... | [View](https://codeforces.com/contest/1873/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Good_Kid.cpp) |
 | 1873A | A Short Sort | 800 | `brute force`, `implementation` | [View](https://codeforces.com/problemset/problem/1873/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Short_Sort.cpp) |
 | 1866A | Ambitious Kid | 800 | `math` | [View](https://codeforces.com/problemset/problem/1866/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1866A_Ambitious_Kid.cpp) |
-| 1862B | B Sequence Game | 800 | `constructive algorithms` | [View](https://codeforces.com/problemset/problem/1862/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Sequence_Game.cpp) |
 | 1862B | Sequence Game | 800 | `constructive algorithms` | [View](https://codeforces.com/problemset/problem/1862/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1862B_Sequence_Game.cpp) |
+| 1862B | B Sequence Game | 800 | `constructive algorithms` | [View](https://codeforces.com/problemset/problem/1862/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Sequence_Game.cpp) |
 | 1858A | Buttons | 800 | `games`, `greedy`, ... | [View](https://codeforces.com/problemset/problem/1858/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1858A_Buttons.cpp) |
 | 1857A | A Array Coloring | 800 | `greedy`, `math` | [View](https://codeforces.com/problemset/problem/1857/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Array_Coloring.cpp) |
 | 1853A | Desorting | 800 | `brute force`, `greedy`, ... | [View](https://codeforces.com/problemset/problem/1853/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1853A_Desorting.cpp) |
@@ -559,8 +565,8 @@
 | 1669A | A Division | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/1669/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Division.cpp) |
 | 1624A | Plus One on the Subset | 800 | `math` | [View](https://codeforces.com/problemset/problem/1624/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1624A_Plus_One_on_the_Subset.cpp) |
 | 1619A | Square String | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/1619/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1619A_Square_String.cpp) |
-| 158A | A Next Round | 800 | `*special`, `implementation` | [View](https://codeforces.com/problemset/problem/158/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Next_Round.cpp) |
 | 158A | A Domino piling | 800 | `*special`, `implementation` | [View](https://codeforces.com/problemset/problem/158/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Domino_piling.cpp) |
+| 158A | A Next Round | 800 | `*special`, `implementation` | [View](https://codeforces.com/problemset/problem/158/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Next_Round.cpp) |
 | 1560A | A Dislike of Threes | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/1560/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Dislike_of_Threes.cpp) |
 | 155A | A I love username | 800 | `brute force` | [View](https://codeforces.com/problemset/problem/155/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_I_love_username.cpp) |
 | 1553A | A Digits Sum | 800 | `math`, `number theory` | [View](https://codeforces.com/problemset/problem/1553/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Digits_Sum.cpp) |
@@ -598,6 +604,9 @@
 | 1154A | A Restoring Three Numbers | 800 | `math` | [View](https://codeforces.com/problemset/problem/1154/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Restoring_Three_Numbers.cpp) |
 | 112A | A Petya and Strings | 800 | `implementation`, `strings` | [View](https://codeforces.com/problemset/problem/112/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Petya_and_Strings.cpp) |
 | 110A | A Nearly Lucky Number | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/110/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Nearly_Lucky_Number.cpp) |
+| 106619H | Standoff | 800 | `implementation` | [View](https://codeforces.com/gym/106619/problem/H) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/106619H_Standoff.cpp) |
+| 106619E | A Distinct Problem | 800 | `implementation` | [View](https://codeforces.com/gym/106619/problem/E) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/106619E_A_Distinct_Problem.cpp) |
+| 104289A | String Removal | 800 | `implementation` | [View](https://codeforces.com/gym/104289/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/104289A_String_Removal.cpp) |
 | 1030A | A In Search of an Easy Problem | 800 | `implementation` | [View](https://codeforces.com/problemset/problem/1030/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_In_Search_of_an_Easy_Problem.cpp) |
 
 <br>
