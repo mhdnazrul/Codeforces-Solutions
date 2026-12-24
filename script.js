@@ -7,14 +7,28 @@ let currentSort = { key: null, dir: 'asc' };
 
 document.addEventListener('DOMContentLoaded', () => {
     fetch('solutions.json')
-        .then(r => r.ok ? r.json() : [])
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`Archive request failed with status ${response.status}`);
+            }
+            return response.json();
+        })
         .then(data => {
-            allSolutions = (Array.isArray(data) ? data : []).map(normalizeEntry);
+            if (!Array.isArray(data)) {
+                throw new TypeError('Archive data must be an array');
+            }
+            allSolutions = data.map(normalizeEntry);
             currentFilteredSolutions = [...allSolutions];
             renderStatistics(allSolutions);
             renderTable(currentFilteredSolutions);
         })
-        .catch(e => console.error(e));
+        .catch(error => {
+            console.error('Failed to load the solution archive:', error);
+            document.getElementById('total-solved').textContent = '-';
+            const noResults = document.getElementById('no-results');
+            noResults.textContent = 'Unable to load the archive. Please try again later.';
+            noResults.style.display = 'block';
+        });
 
     const searchBox = document.getElementById('searchInput');
     let debounceTimer;
@@ -76,22 +90,52 @@ function renderTable(data) {
     data.forEach(sol => {
         const tr = document.createElement('tr');
         const rClass = getLevelClass(sol.rating);
-        
-        let tagsHtml = '';
-        sol.tags.slice(0, 2).forEach(t => tagsHtml += `<span class="tag">${t}</span>`);
-        
-        tr.innerHTML = `
-            <td>${sol.problemId}</td>
-            <td>${sol.problemName}</td>
-            <td><span class="rating-badge lvl-${rClass}">${sol.rating || 'N/A'}</span></td>
-            <td>${tagsHtml}</td>
-            <td class="center-align">
-                <a href="${sol.questionUrl}" target="_blank" class="action-btn btn-problem"><i class="fas fa-external-link-alt"></i> Prob</a>
-                <a href="${sol.solutionUrl}" target="_blank" class="action-btn btn-sol"><i class="fas fa-code"></i> Code</a>
-            </td>
-        `;
+
+        const idCell = document.createElement('td');
+        idCell.textContent = sol.problemId;
+        tr.appendChild(idCell);
+
+        const nameCell = document.createElement('td');
+        nameCell.textContent = sol.problemName;
+        tr.appendChild(nameCell);
+
+        const ratingCell = document.createElement('td');
+        const ratingBadge = document.createElement('span');
+        ratingBadge.className = `rating-badge lvl-${rClass}`;
+        ratingBadge.textContent = sol.rating || 'N/A';
+        ratingCell.appendChild(ratingBadge);
+        tr.appendChild(ratingCell);
+
+        const tagsCell = document.createElement('td');
+        sol.tags.slice(0, 2).forEach(tag => {
+            const tagBadge = document.createElement('span');
+            tagBadge.className = 'tag';
+            tagBadge.textContent = String(tag);
+            tagsCell.appendChild(tagBadge);
+        });
+        tr.appendChild(tagsCell);
+
+        const linksCell = document.createElement('td');
+        linksCell.className = 'center-align';
+        linksCell.appendChild(createActionLink(sol.questionUrl, 'action-btn btn-problem', 'fas fa-external-link-alt', 'Prob'));
+        linksCell.appendChild(createActionLink(sol.solutionUrl, 'action-btn btn-sol', 'fas fa-code', 'Code'));
+        tr.appendChild(linksCell);
+
         tbody.appendChild(tr);
     });
+}
+
+function createActionLink(url, className, iconClass, label) {
+    const link = document.createElement('a');
+    link.href = url || '#';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.className = className;
+
+    const icon = document.createElement('i');
+    icon.className = iconClass;
+    link.append(icon, document.createTextNode(` ${label}`));
+    return link;
 }
 
 function getLevelClass(r) {
@@ -122,11 +166,12 @@ function sortTable(key, toggle = true) {
         else { currentSort.key = key; currentSort.dir = 'asc'; }
     }
     const dir = currentSort.dir === 'asc' ? 1 : -1;
+    const sortKey = key === 'id' ? 'problemId' : key === 'name' ? 'problemName' : key;
     
     currentFilteredSolutions.sort((a,b) => {
-        let va = a[key], vb = b[key];
+        let va = a[sortKey], vb = b[sortKey];
         if (key === 'rating') return (va - vb) * dir;
-        if (key === 'problemId' || key === 'id') 
+        if (sortKey === 'problemId')
             return String(va).localeCompare(String(vb), undefined, { numeric: true, sensitivity: 'base' }) * dir;
         return String(va).localeCompare(String(vb)) * dir;
     });
