@@ -2,6 +2,8 @@ import os
 import json
 import re
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 DIRECTORIES = ["Solutions", "Gyms", "Groups"]
 WEB_DIR = "Web"
@@ -14,20 +16,47 @@ problems_data = []
 stats = {"total": 0, "by_rating": {}, "by_tag": {}}
 cf_problems_cache = {}
 
+session = requests.Session()
+retry_policy = Retry(
+    total=3,
+    connect=3,
+    read=3,
+    status=3,
+    backoff_factor=1,
+    status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods=frozenset({"GET"}),
+    respect_retry_after_header=True,
+)
+adapter = HTTPAdapter(max_retries=retry_policy)
+session.mount("https://", adapter)
+
+
 def get_cf_problems():
+    cf_problems_cache.clear()
     try:
         print("Fetching Codeforces data...")
-        resp = requests.get(CF_API_URL, timeout=15).json()
-        if resp["status"] == "OK":
-            for p in resp["result"]["problems"]:
-                pid = f"{p.get('contestId')}{p.get('index')}"
-                cf_problems_cache[pid] = p
-                if 'id' in p:
-                    num_id = f"{p.get('id')}{p.get('index')}"
-                    if num_id != pid:
-                        cf_problems_cache[num_id] = p
-    except Exception as e:
-        print(f"API Warning: {e}")
+        response = session.get(CF_API_URL, timeout=(5, 15))
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, dict) or payload.get("status") != "OK":
+            raise ValueError("Codeforces API returned an unsuccessful response")
+
+        result = payload.get("result")
+        if not isinstance(result, dict) or not isinstance(result.get("problems"), list):
+            raise ValueError("Codeforces API response did not contain a problem list")
+        if any(not isinstance(problem, dict) for problem in result["problems"]):
+            raise ValueError("Codeforces API response contained an invalid problem")
+
+        for problem in result["problems"]:
+            problem_id = f"{problem.get('contestId')}{problem.get('index')}"
+            cf_problems_cache[problem_id] = problem
+            if "id" in problem:
+                numeric_id = f"{problem.get('id')}{problem.get('index')}"
+                if numeric_id != problem_id:
+                    cf_problems_cache[numeric_id] = problem
+    except (requests.RequestException, ValueError) as exc:
+        print(f"Warning: Codeforces API unavailable after retries ({exc}); using fallback metadata.")
+
 
 def sanitize_filename(filename):
     name, ext = os.path.splitext(filename)
@@ -70,13 +99,18 @@ def detect_metadata(content, filename, folder_name):
     return link, contest_id, index
 
 def process_files():
+    seen_files.clear()
+    problems_data.clear()
+    cf_problems_cache.clear()
+    stats.update(total=0, by_rating={}, by_tag={})
     get_cf_problems()
-    if not os.path.exists(WEB_DIR): os.makedirs(WEB_DIR)
+    os.makedirs(WEB_DIR, exist_ok=True)
 
     for folder in DIRECTORIES:
         if not os.path.exists(folder): continue
-        for root, _, files in os.walk(folder):
-            for file in files:
+        for root, directories, files in os.walk(folder):
+            directories.sort()
+            for file in sorted(files):
                 if not any(file.endswith(ext) for ext in EXTENSIONS): continue
                 
                 original_path = os.path.join(root, file)
@@ -85,19 +119,25 @@ def process_files():
                 
                 if original_path != new_path:
                     try:
+                        if os.path.exists(new_path):
+                            raise FileExistsError(f"destination already exists: {new_path}")
                         os.rename(original_path, new_path)
                         file = new_filename
-                    except: continue
+                    except OSError as exc:
+                        print(f"Warning: could not normalize filename {original_path!r}: {exc}")
+                        continue
                 
                 file_key = os.path.relpath(new_path, os.getcwd()).lower()
                 if file_key in seen_files:
-                    try: os.remove(new_path); continue
-                    except: pass
+                    print(f"Warning: skipping duplicate archive path {new_path!r}")
+                    continue
                 seen_files.add(file_key)
 
                 try:
                     with open(new_path, 'r', encoding='utf-8', errors='ignore') as f: content = f.read()
-                except: content = ""
+                except OSError as exc:
+                    print(f"Warning: could not read {new_path!r}: {exc}")
+                    continue
 
                 q_link, cid, idx = detect_metadata(content, file, folder)
                 p_name = new_filename.split('.')[0].replace('_', ' ')

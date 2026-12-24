@@ -141,7 +141,6 @@ Groups/build/
 Web/node_modules/
 Web/npm-debug.log
 Web/yarn-error.log
-Web/.nojekyll  # Keep for Pages, but ignore if regenerated
 Web/dist/
 Web/build/
 Web/_site/
