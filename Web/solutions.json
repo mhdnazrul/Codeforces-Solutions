@@ -430,6 +430,18 @@
     "filename": "1866A_Ambitious_Kid.cpp"
   },
   {
+    "id": "1869A",
+    "name": "Make It Zero",
+    "rating": 900,
+    "rating_source": "api",
+    "tags": [
+      "constructive algorithms"
+    ],
+    "q_link": "https://codeforces.com/contest/1869/problem/A",
+    "sol_path": "Solutions/1869A_Make_It_Zero.cpp",
+    "filename": "1869A_Make_It_Zero.cpp"
+  },
+  {
     "id": "1873C",
     "name": "Target Practice",
     "rating": 800,

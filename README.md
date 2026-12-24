@@ -6,7 +6,7 @@
 </p>
 <p align="center">
     <img src="https://img.shields.io/badge/Language-C++%20%7C%20Python-blue?style=for-the-badge&logo=c%2B%2B" alt="Language">
-    <img src="https://img.shields.io/badge/Total%20Solved-536-00b894?style=for-the-badge&logo=codeforces" alt="Total">
+    <img src="https://img.shields.io/badge/Total%20Solved-537-00b894?style=for-the-badge&logo=codeforces" alt="Total">
 </p>
 <p align="center">
     <b>🚀 Find me on: </b>
@@ -16,14 +16,14 @@
 ---
 
 ## 📊 Statistics
-**Total Problems Solved:** 536
+**Total Problems Solved:** 537
 
 <details><summary><b>Breakdown by Difficulty</b></summary>
 
 | Difficulty | Count |
 | :--- | :--- |
 | 800 | 317 |
-| 900 | 101 |
+| 900 | 102 |
 | 1000 | 48 |
 | 1100 | 30 |
 | 1200 | 15 |
@@ -43,7 +43,7 @@
 | brute force | 81 |
 | combinatorics | 4 |
 | communication | 2 |
-| constructive algorithms | 54 |
+| constructive algorithms | 55 |
 | data structures | 16 |
 | dfs and similar | 6 |
 | dp | 27 |
@@ -264,6 +264,7 @@
 | 1883B | B Chemistry | 900 | `strings` | [View](https://codeforces.com/problemset/problem/1883/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Chemistry.cpp) |
 | 1878C | C Vasilije in Cacak | 900 | `math` | [View](https://codeforces.com/problemset/problem/1878/C) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/C_Vasilije_in_Cacak.cpp) |
 | 1875A | A Jellyfish and Undertale | 900 | `brute force`, `greedy` | [View](https://codeforces.com/contest/1875/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/A_Jellyfish_and_Undertale.cpp) |
+| 1869A | Make It Zero | 900 | `constructive algorithms` | [View](https://codeforces.com/contest/1869/problem/A) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1869A_Make_It_Zero.cpp) |
 | 1855B | Longest Divisors Interval | 900 | `brute force`, `combinatorics`, ... | [View](https://codeforces.com/contest/1855/problem/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/1855B_Longest_Divisors_Interval.cpp) |
 | 1850D | D Balanced Round | 900 | `brute force`, `greedy`, ... | [View](https://codeforces.com/problemset/problem/1850/D) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/D_Balanced_Round.cpp) |
 | 1837B | B Comparison String | 900 | `greedy` | [View](https://codeforces.com/problemset/problem/1837/B) | [Code](https://github.com/mhdnazrul/Codeforces-Solutions/blob/main/Solutions/B_Comparison_String.cpp) |
